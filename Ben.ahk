@@ -41,6 +41,7 @@ TrayTip, % programTitle, Loaded
 #Include Modules\CopyPaste.ahk
 #Include Modules\Guid.ahk
 #Include Modules\Emoji.ahk
+#Include Modules\TinyText.ahk
 #Include Modules\RatioResize.ahk
 #Include Modules\WindowManipulation.ahk
 
